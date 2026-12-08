@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+machine-learning/data/
+backend/models/*.pth

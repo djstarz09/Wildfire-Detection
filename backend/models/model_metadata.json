@@ -1,0 +1,17 @@
+{
+  "architecture": "mobilenet_v3_large",
+  "model_name": "mobilenet_v3_large",
+  "classes": [
+    "no_fire",
+    "fire"
+  ],
+  "decision_threshold": 0.44000000000000006,
+  "image_size": 224,
+  "test_metrics": {
+    "accuracy": 0.9964912280701754,
+    "precision": 0.993006993006993,
+    "recall": 1.0,
+    "f1": 0.9964912280701754,
+    "roc_auc": 1.0
+  }
+}
