@@ -425,7 +425,7 @@ export default function History() {
     <>
       <div className="top">
         <div>
-          <p className="eyebrow">YOUR RECORDS</p>
+          <p className="eyebrow">Your records</p>
           <h1>Assessment history</h1>
           <p className="muted">
             Only your account's saved assessments are shown.
